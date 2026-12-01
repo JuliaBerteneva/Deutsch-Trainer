@@ -262,6 +262,42 @@ topic('relativ', 'Relativsatz', 'KB Kap.2; ÜB Kap.14–16',
   od('Das ist das Haus, das ich kaufen möchte.', 'Глагол в конце придаточного.')])
 
 
+topic('indirekte', 'Indirekte Fragen (ob / w-Fragewort)', 'KB S.81; ÜB S.95–96 (2026-12-01)',
+ ['Вводные фразы: Können Sie mir sagen, … / Ich möchte wissen, … / Wissen Sie, …',
+  'Вопрос с вопросительным словом: w-Wort остаётся (wie viel, welche, wann, wo, was), а глагол уходит в КОНЕЦ: Wie viel Speicherplatz hat das Handy? → Können Sie mir sagen, wie viel Speicherplatz das Handy hat?',
+  'Вопрос без вопросительного слова (Ja/Nein): добавляем ob, глагол в конец: Gibt es das Handy in Blau? → Ich möchte wissen, ob es das Handy in Blau gibt.',
+  'Отделяемый глагол в конце собирается: Wann fängt der Kurs an? → Wissen Sie, wann der Kurs anfängt?',
+  'wissen: ich weiß, du weißt, er/sie/es weiß, wir wissen, ihr wisst, sie/Sie wissen.'],
+ [mc('Können Sie mir sagen, wie viel Speicherplatz das Handy ___?', 'hat', ['hat das Handy', 'haben', 'hatte'], 'В придаточном глагол стоит в конце: …das Handy hat.'),
+  mc('Ich möchte wissen, ___ es das Handy in Schwarz gibt. (Ja/Nein-вопрос)', 'ob', ['wie', 'dass', 'wann'], 'Вопрос без вопросительного слова → ob.'),
+  mc('Wissen Sie, ___ der Akku hält? (Wie lange hält der Akku?)', 'wie lange', ['ob lange', 'lange wie', 'dass'], 'w-вопрос → w-слово остаётся: wie lange.'),
+  mc('Wissen Sie, ob man das Handy ohne Vertrag kaufen ___?', 'kann', ['man kann', 'können', 'kaufen kann'], 'Модальный глагол в конце придаточного: …kaufen kann.'),
+  mc('Peter, ___ du, wo der Kurs stattfindet?', 'weißt', ['wisst', 'weiß', 'wissen'], 'wissen: du weißt.'),
+  mc('Ich ___ nicht, wo der Bahnhof ist.', 'weiß', ['weißt', 'wissen', 'wisse'], 'wissen: ich weiß.'),
+  mc('Wissen Sie, wann der Film ___? (anfangen)', 'anfängt', ['fängt an', 'anfangt', 'angefangen'], 'Отделяемая приставка в придаточном не отделяется: anfängt.'),
+  mc('Können Sie mir sagen, ___ dieses Tablet kostet? (Was kostet dieses Tablet?)', 'was', ['ob', 'dass', 'wer'], 'was — вопросительное слово остаётся.'),
+  od('Können Sie mir sagen, wie viel das Handy kostet?', 'Глагол в конце придаточного.'),
+  od('Ich möchte wissen, ob es das Tablet auch in Weiß gibt.', 'ob + глагол в конце.'),
+  od('Wissen Sie, welche Tarife es gibt?'),
+  od('Ich möchte wissen, was die Smartwatch kostet.')])
+
+topic('zumnomen', 'zum + Nomen (Infinitiv): eine App zum Navigieren', 'KB S.83; ÜB S.98–99 (2026-12-01)',
+ ['Цель/назначение: eine App zum Navigieren — приложение для навигации. Формула: zum + глагол как существительное (с большой буквы).',
+  'zum Lesen, zum Schreiben, zum Telefonieren, zum Fotografieren.',
+  'Если есть дополнение — оно идёт после с von: zum Lesen von Zeitungen, zum Fotografieren von Sehenswürdigkeiten.',
+  'Примеры: Ich nutze es zum Telefonieren. Er braucht ein Flugticket zum Fliegen.'],
+ [mc('Das ist eine App ___ Navigieren.', 'zum', ['zu', 'zur', 'um'], 'zum + глагол как существительное: zum Navigieren.'),
+  mc('Ich brauche eine Kamera ___ Fotografieren.', 'zum', ['zu', 'zur', 'für'], 'zum Fotografieren.'),
+  mc('Ich nutze mein Handy zum ___. (telefonieren)', 'Telefonieren', ['telefonieren', 'Telefoniert', 'Telefonierung'], 'После zum глагол пишется с большой буквы: zum Telefonieren.'),
+  mc('Eine App zum Lesen ___ Zeitungen.', 'von', ['der', 'für', 'mit'], 'Дополнение: zum Lesen von Zeitungen.'),
+  mc('Er braucht eine Brille zum ___. (lesen)', 'Lesen', ['lesen', 'Gelesen', 'Lesung'], 'zum Lesen.'),
+  mc('James braucht Stiefel zum ___. (wandern)', 'Wandern', ['wandern', 'Gewandert', 'Wanderen'], 'zum Wandern.'),
+  mc('Der Kuli ist zum ___ von Postkarten. (schreiben)', 'Schreiben', ['schreiben', 'Schreibung', 'Geschrieben'], 'zum Schreiben von Postkarten.'),
+  od('Ich habe eine App zum Navigieren.'),
+  od('Das ist eine App zum Lesen von Zeitungen.'),
+  od('James braucht ein Flugticket zum Fliegen.'),
+  od('Ich nutze mein Smartphone zum Herunterladen von Musik.')])
+
 import random
 topic('wortbildung', 'Wortbildung: Nomen auf -heit, -keit, -ung', 'KB S.67; ÜB S.78 (2026-11-20)',
  ['Суффиксы -heit, -keit, -ung образуют существительные; они ВСЕГДА женского рода: die.',

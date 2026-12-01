@@ -14121,6 +14121,246 @@
 ]
 },
 {
+"id": "indirekte",
+"title": "Indirekte Fragen (ob / w-Fragewort)",
+"src": "KB S.81; ÜB S.95–96 (2026-12-01)",
+"rule": [
+"Вводные фразы: Können Sie mir sagen, … / Ich möchte wissen, … / Wissen Sie, …",
+"Вопрос с вопросительным словом: w-Wort остаётся (wie viel, welche, wann, wo, was), а глагол уходит в КОНЕЦ: Wie viel Speicherplatz hat das Handy? → Können Sie mir sagen, wie viel Speicherplatz das Handy hat?",
+"Вопрос без вопросительного слова (Ja/Nein): добавляем ob, глагол в конец: Gibt es das Handy in Blau? → Ich möchte wissen, ob es das Handy in Blau gibt.",
+"Отделяемый глагол в конце собирается: Wann fängt der Kurs an? → Wissen Sie, wann der Kurs anfängt?",
+"wissen: ich weiß, du weißt, er/sie/es weiß, wir wissen, ihr wisst, sie/Sie wissen."
+],
+"items": [
+{
+"t": "mc",
+"q": "Können Sie mir sagen, wie viel Speicherplatz das Handy ___?",
+"a": "hat",
+"w": [
+"hat das Handy",
+"haben",
+"hatte"
+],
+"e": "В придаточном глагол стоит в конце: …das Handy hat."
+},
+{
+"t": "mc",
+"q": "Ich möchte wissen, ___ es das Handy in Schwarz gibt. (Ja/Nein-вопрос)",
+"a": "ob",
+"w": [
+"wie",
+"dass",
+"wann"
+],
+"e": "Вопрос без вопросительного слова → ob."
+},
+{
+"t": "mc",
+"q": "Wissen Sie, ___ der Akku hält? (Wie lange hält der Akku?)",
+"a": "wie lange",
+"w": [
+"ob lange",
+"lange wie",
+"dass"
+],
+"e": "w-вопрос → w-слово остаётся: wie lange."
+},
+{
+"t": "mc",
+"q": "Wissen Sie, ob man das Handy ohne Vertrag kaufen ___?",
+"a": "kann",
+"w": [
+"man kann",
+"können",
+"kaufen kann"
+],
+"e": "Модальный глагол в конце придаточного: …kaufen kann."
+},
+{
+"t": "mc",
+"q": "Peter, ___ du, wo der Kurs stattfindet?",
+"a": "weißt",
+"w": [
+"wisst",
+"weiß",
+"wissen"
+],
+"e": "wissen: du weißt."
+},
+{
+"t": "mc",
+"q": "Ich ___ nicht, wo der Bahnhof ist.",
+"a": "weiß",
+"w": [
+"weißt",
+"wissen",
+"wisse"
+],
+"e": "wissen: ich weiß."
+},
+{
+"t": "mc",
+"q": "Wissen Sie, wann der Film ___? (anfangen)",
+"a": "anfängt",
+"w": [
+"fängt an",
+"anfangt",
+"angefangen"
+],
+"e": "Отделяемая приставка в придаточном не отделяется: anfängt."
+},
+{
+"t": "mc",
+"q": "Können Sie mir sagen, ___ dieses Tablet kostet? (Was kostet dieses Tablet?)",
+"a": "was",
+"w": [
+"ob",
+"dass",
+"wer"
+],
+"e": "was — вопросительное слово остаётся."
+},
+{
+"t": "order",
+"s": "Können Sie mir sagen, wie viel das Handy kostet?",
+"e": "Глагол в конце придаточного.",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Ich möchte wissen, ob es das Tablet auch in Weiß gibt.",
+"e": "ob + глагол в конце.",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Wissen Sie, welche Tarife es gibt?",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Ich möchte wissen, was die Smartwatch kostet.",
+"e": "",
+"hint": ""
+}
+]
+},
+{
+"id": "zumnomen",
+"title": "zum + Nomen (Infinitiv): eine App zum Navigieren",
+"src": "KB S.83; ÜB S.98–99 (2026-12-01)",
+"rule": [
+"Цель/назначение: eine App zum Navigieren — приложение для навигации. Формула: zum + глагол как существительное (с большой буквы).",
+"zum Lesen, zum Schreiben, zum Telefonieren, zum Fotografieren.",
+"Если есть дополнение — оно идёт после с von: zum Lesen von Zeitungen, zum Fotografieren von Sehenswürdigkeiten.",
+"Примеры: Ich nutze es zum Telefonieren. Er braucht ein Flugticket zum Fliegen."
+],
+"items": [
+{
+"t": "mc",
+"q": "Das ist eine App ___ Navigieren.",
+"a": "zum",
+"w": [
+"zu",
+"zur",
+"um"
+],
+"e": "zum + глагол как существительное: zum Navigieren."
+},
+{
+"t": "mc",
+"q": "Ich brauche eine Kamera ___ Fotografieren.",
+"a": "zum",
+"w": [
+"zu",
+"zur",
+"für"
+],
+"e": "zum Fotografieren."
+},
+{
+"t": "mc",
+"q": "Ich nutze mein Handy zum ___. (telefonieren)",
+"a": "Telefonieren",
+"w": [
+"telefonieren",
+"Telefoniert",
+"Telefonierung"
+],
+"e": "После zum глагол пишется с большой буквы: zum Telefonieren."
+},
+{
+"t": "mc",
+"q": "Eine App zum Lesen ___ Zeitungen.",
+"a": "von",
+"w": [
+"der",
+"für",
+"mit"
+],
+"e": "Дополнение: zum Lesen von Zeitungen."
+},
+{
+"t": "mc",
+"q": "Er braucht eine Brille zum ___. (lesen)",
+"a": "Lesen",
+"w": [
+"lesen",
+"Gelesen",
+"Lesung"
+],
+"e": "zum Lesen."
+},
+{
+"t": "mc",
+"q": "James braucht Stiefel zum ___. (wandern)",
+"a": "Wandern",
+"w": [
+"wandern",
+"Gewandert",
+"Wanderen"
+],
+"e": "zum Wandern."
+},
+{
+"t": "mc",
+"q": "Der Kuli ist zum ___ von Postkarten. (schreiben)",
+"a": "Schreiben",
+"w": [
+"schreiben",
+"Schreibung",
+"Geschrieben"
+],
+"e": "zum Schreiben von Postkarten."
+},
+{
+"t": "order",
+"s": "Ich habe eine App zum Navigieren.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Das ist eine App zum Lesen von Zeitungen.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "James braucht ein Flugticket zum Fliegen.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Ich nutze mein Smartphone zum Herunterladen von Musik.",
+"e": "",
+"hint": ""
+}
+]
+},
+{
 "id": "wortbildung",
 "title": "Wortbildung: Nomen auf -heit, -keit, -ung",
 "src": "KB S.67; ÜB S.78 (2026-11-20)",
