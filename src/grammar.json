@@ -14361,6 +14361,98 @@
 ]
 },
 {
+"id": "untrennbar",
+"title": "Untrennbare Verben (be-, emp-, ent-, er-, ge-, ver-, zer-)",
+"src": "Wortschatz & Grammatik A2 S.76–79 (2026-12-06)",
+"rule": [
+"Приставки be-, emp-, ent-, er-, ge-, ver-, zer- НЕ отделяются: Der Verkäufer berät den Kunden. Ich vergesse es nicht.",
+"Ударение не на приставке; Partizip II без ge-: beraten, vergessen, empfohlen, verlaufen (sich verlaufen → verlaufen).",
+"Отделяемые (an-, auf-, aus-, ein-, mit-, nach-, um-, ab-): Der Unterricht fängt um 8:30 an. Sie steht um 9 Uhr auf.",
+"Модальный глагол: инфинитив целиком — Ich will früh aufstehen / mich beschweren."
+],
+"items": [
+{
+"t": "mc",
+"q": "Der Verkäufer ___ den Kunden. (beraten)",
+"a": "berät",
+"w": [
+"rät be",
+"beratet",
+"berät an"
+],
+"e": "be- не отделяется: er berät."
+},
+{
+"t": "mc",
+"q": "Du ___ nicht, den Brief einzuwerfen! (vergessen)",
+"a": "vergisst",
+"w": [
+"gisst ver",
+"vergessst",
+"vergisset"
+],
+"e": "vergessen: er/du vergisst — ver- не отделяется."
+},
+{
+"t": "mc",
+"q": "Der Reiseführer ___ das Restaurant. (empfehlen)",
+"a": "empfiehlt",
+"w": [
+"fiehlt emp",
+"empfehlt",
+"empfehlet"
+],
+"e": "empfehlen → empfiehlt (e → ie)."
+},
+{
+"t": "mc",
+"q": "Die Kellnerin ___, und der Teller fällt. (erschrecken)",
+"a": "erschrickt",
+"w": [
+"schrickt er",
+"erschreckt",
+"erschrickst"
+],
+"e": "er- не отделяется; erschrecken → erschrickt."
+},
+{
+"t": "mc",
+"q": "Max ___ sich respektlos. (sich benehmen)",
+"a": "benimmt",
+"w": [
+"nimmt be",
+"benehmt",
+"benimmst"
+],
+"e": "benehmen → benimmt (e → i)."
+},
+{
+"t": "order",
+"s": "Sie kommen um 10:30 Uhr am Flughafen an.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Der Verkäufer berät den Kunden sehr geduldig.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Du vergisst bitte den Brief nicht!",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Wir ziehen in ein besseres Hotel um.",
+"e": "",
+"hint": ""
+}
+]
+},
+{
 "id": "wortbildung",
 "title": "Wortbildung: Nomen auf -heit, -keit, -ung",
 "src": "KB S.67; ÜB S.78 (2026-11-20)",

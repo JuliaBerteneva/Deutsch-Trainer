@@ -298,6 +298,21 @@ topic('zumnomen', 'zum + Nomen (Infinitiv): eine App zum Navigieren', 'KB S.83; 
   od('James braucht ein Flugticket zum Fliegen.'),
   od('Ich nutze mein Smartphone zum Herunterladen von Musik.')])
 
+topic('untrennbar', 'Untrennbare Verben (be-, emp-, ent-, er-, ge-, ver-, zer-)', 'Wortschatz & Grammatik A2 S.76–79 (2026-12-06)',
+ ['Приставки be-, emp-, ent-, er-, ge-, ver-, zer- НЕ отделяются: Der Verkäufer berät den Kunden. Ich vergesse es nicht.',
+  'Ударение не на приставке; Partizip II без ge-: beraten, vergessen, empfohlen, verlaufen (sich verlaufen → verlaufen).',
+  'Отделяемые (an-, auf-, aus-, ein-, mit-, nach-, um-, ab-): Der Unterricht fängt um 8:30 an. Sie steht um 9 Uhr auf.',
+  'Модальный глагол: инфинитив целиком — Ich will früh aufstehen / mich beschweren.'],
+ [mc('Der Verkäufer ___ den Kunden. (beraten)', 'berät', ['rät be', 'beratet', 'berät an'], 'be- не отделяется: er berät.'),
+  mc('Du ___ nicht, den Brief einzuwerfen! (vergessen)', 'vergisst', ['gisst ver', 'vergessst', 'vergisset'], 'vergessen: er/du vergisst — ver- не отделяется.'),
+  mc('Der Reiseführer ___ das Restaurant. (empfehlen)', 'empfiehlt', ['fiehlt emp', 'empfehlt', 'empfehlet'], 'empfehlen → empfiehlt (e → ie).'),
+  mc('Die Kellnerin ___, und der Teller fällt. (erschrecken)', 'erschrickt', ['schrickt er', 'erschreckt', 'erschrickst'], 'er- не отделяется; erschrecken → erschrickt.'),
+  mc('Max ___ sich respektlos. (sich benehmen)', 'benimmt', ['nimmt be', 'benehmt', 'benimmst'], 'benehmen → benimmt (e → i).'),
+  od('Sie kommen um 10:30 Uhr am Flughafen an.'),
+  od('Der Verkäufer berät den Kunden sehr geduldig.'),
+  od('Du vergisst bitte den Brief nicht!'),
+  od('Wir ziehen in ein besseres Hotel um.')])
+
 import random
 topic('wortbildung', 'Wortbildung: Nomen auf -heit, -keit, -ung', 'KB S.67; ÜB S.78 (2026-11-20)',
  ['Суффиксы -heit, -keit, -ung образуют существительные; они ВСЕГДА женского рода: die.',

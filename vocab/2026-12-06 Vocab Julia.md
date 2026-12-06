@@ -1,0 +1,202 @@
+# Vocab — 2026-12-06
+
+**Kursbuch S.84 — Stirbt das Buch?**
+- die Lösung, -en — решение
+- verbrauchen — расходовать, потреблять
+- umweltfreundlich — экологичный
+- die Daten (Pl) — данные
+- zuverlässig — надёжный
+- heutig — сегодняшний
+- das E-Book, -s — электронная книга
+- der Nachteil, -e — недостаток
+- der Vorteil, -e — преимущество
+- die Meinung äußern — высказать мнение
+- zustimmen — соглашаться
+- widersprechen — возражать
+- Ich stimme dir zu. — Я с тобой согласен.
+- Du hast Recht. — Ты прав.
+- Ich sehe das anders. — Я вижу это иначе.
+- Das stimmt nicht. — Это неправда.
+- unsicher sein — быть неуверенным
+- Bist du sicher, dass …? — Ты уверен, что …?
+
+**Kursbuch S.86 — Deutsch aktiv 9|10**
+- der Büroalltag — офисные будни
+- der Speicherplatz — место в памяти
+- löschen — удалять
+- öffnen — открывать
+- speichern — сохранять
+- senden — отправлять
+- weiterleiten — пересылать
+- ausdrucken — распечатывать
+- schließen — закрывать
+- der Anhang, ..-e — вложение
+- die Spam-E-Mail, -s — спам
+- fotografieren — фотографировать
+- das Display, -s — дисплей
+- der Akku, -s — аккумулятор
+- kaputt — сломан
+- langsam — медленный
+- surfen — сёрфить в интернете
+
+**Kursbuch S.88 — Panorama: Auf der Messe**
+- die Messe, -n — ярмарка, выставка
+- sich treffen — встречаться
+- die Visitenkarte, -n — визитка
+- tauschen — обмениваться
+- beraten — консультировать
+- zuhören — слушать
+- ausstellen — выставлять
+- teilnehmen — участвовать
+- besprechen — обсуждать
+- der Messestand, ..-e — стенд на выставке
+- der Geschäftspartner, - / die Geschäftspartnerin, -nen — деловой партнёр
+- der Termin, -e — встреча, срок
+- die Präsentation, -en — презентация
+- verschieben — переносить
+- vereinbaren — договариваться
+
+**Kursbuch S.90 — Freunde tun gut**
+- die Freundschaft, -en — дружба
+- ehrlich sein — быть честным
+- zusammen Spaß haben — вместе веселиться
+- alles sagen können — можно всё рассказать
+- das Zitat, -e — цитата
+- berühmt — знаменитый
+- das Unglück — несчастье
+- das Glück — счастье
+- anrufen — звонить
+- das Wörternetz, -e — карта слов
+- Ich finde, dass … — Я считаю, что …
+- Das Zitat gefällt mir (nicht). — Цитата мне (не) нравится.
+
+**Wortschatz & Grammatik A2, S.10 — Person, Familie**
+- der Ehemann, ..-er — муж
+- der Bub / der Junge, -n — мальчик
+- der Sohn, ..-e — сын
+- die Tochter, ..- — дочь
+- der Österreicher / die Österreicherin — австриец/австрийка
+- der Deutsche / die Deutsche — немец/немка
+- der Schweizer / die Schweizerin — швейцарец/швейцарка
+- der Ausländer / die Ausländerin — иностранец/иностранка
+- der Onkel, - — дядя
+- die Tante, -n — тётя
+- die Großmutter, ..- — бабушка
+- der Großvater, ..- — дедушка
+- die Großeltern (Pl) — бабушка и дедушка
+- die Cousine, -n / der Cousin, -s — двоюродная сестра / брат
+- Sehr geehrte Damen und Herren — Уважаемые дамы и господа
+
+**Wortschatz & Grammatik A2, S.11**
+- die Familie, -n — семья
+- die Eltern (Pl) — родители
+- das Ehepaar, -e — супружеская пара
+- das Kind, -er — ребёнок
+- die Verwandten (Pl) — родственники
+- die Oma, -s / der Opa, -s — бабуля / дедуля
+- das Baby, -s — младенец
+- jung — молодой
+- dünn — тонкий, худой
+- dick — толстый
+- hässlich — некрасивый
+- hübsch — симпатичный
+- kurz — короткий
+- lang — длинный
+- weich — мягкий
+- das Haar, -e — волос
+- die Augenfarbe, -n — цвет глаз
+- das Fell — шерсть (животного)
+- die Katze, -n — кошка
+
+**Wortschatz & Grammatik A2, S.12 — Характер**
+- neugierig — любопытный
+- freundlich / unfreundlich — дружелюбный / недружелюбный
+- sympathisch — симпатичный (по характеру)
+- lügen — лгать
+- zufrieden mit — доволен чем-то
+- intelligent — умный
+- sportlich — спортивный
+- ehrlich — честный
+- ruhig — спокойный
+- eifersüchtig — ревнивый
+- fröhlich — весёлый
+- lustig — смешной, весёлый
+- nett — милый
+- nervös — нервный
+- dumm — глупый
+- blöd — тупой
+- ernst — серьёзный
+- traurig — грустный
+- glücklich — счастливый
+- komisch — странный, смешной
+- der Bart, ..-e — борода
+- der Humor — юмор
+- was für ein Typ — что за тип
+- dunkel — тёмный
+
+**Wortschatz & Grammatik A2, S.76–79 — Verben (trennbar / untrennbar)**
+- anfangen (fängt an) — начинать(ся)
+- ausschlafen (schläft aus) — выспаться
+- versprechen (verspricht) — обещать
+- erschrecken (erschrickt) — испугаться
+- fallen (fällt) — падать
+- beraten (berät) — консультировать
+- gefallen (gefällt) — нравиться
+- sich benehmen (benimmt sich) — вести себя
+- unterbrechen (unterbricht) — прерывать
+- einwerfen (wirft ein) — бросить (в ящик)
+- vergessen (vergisst) — забывать
+- empfehlen (empfiehlt) — рекомендовать
+- schenken — дарить
+- sich verlaufen (verläuft sich) — заблудиться
+- wachsen (wächst) — расти
+- ankommen — прибывать
+- besichtigen — осматривать
+- nachlesen — почитать, прочитать
+- aufstehen — вставать
+- sich beschweren — жаловаться
+- umziehen — переезжать
+- einkaufen — делать покупки
+- ausleihen — брать напрокат
+- ausgehen — выходить, гулять
+- besuchen — посещать
+- einladen — приглашать
+- übersetzen — переводить
+- kennenlernen — знакомиться
+- spazieren gehen — гулять
+- einpacken — упаковывать
+- bezahlen — оплачивать
+- verlassen — покидать
+- abfliegen — вылетать
+- verteilen — раздавать
+- der Reiseführer, - — путеводитель
+- die Altstadt — старый город
+- das Nachtleben — ночная жизнь
+- die Hotelrechnung, -en — счёт за отель
+
+**Veronika, Kapitel 5 — «Was will ich?» (S.49–54)**
+- sich konzentrieren — сосредоточиваться
+- sich verlieben — влюбляться
+- der Künstler, - — художник
+- etwas betrachten — рассматривать
+- je (= schon einmal) — когда-либо
+- sich entscheiden — решаться, выбирать
+- schweigsam — молчаливый
+- jdn. umarmen — обнимать
+- überlegen — обдумывать
+- den Kopf schütteln — качать головой
+- unglaublich — невероятный
+- das Wunder, - — чудо
+- die Seele, -n — душа
+- rosten — ржаветь
+- sich trennen von — расставаться с
+- verliebt — влюблённый
+- verbringen — проводить (время)
+- die Verabredung, -en — договорённость о встрече
+- pünktlich — пунктуальный
+- heiraten — жениться
+- der Sekt — игристое вино
+- der Kühlschrank, ..-e — холодильник
+- verschlossen — замкнутый
+- seltsam — странный
+- ironisch — иронично
