@@ -184,7 +184,11 @@ function toast(msg) {
 
 /* ---------- выбор слов для сессии ---------- */
 const activeWords = () => VOCAB.filter(w => !getP(w.key).hidden);
-function newOrder(list) {
+// слова из списков преподавателя (файлы «… Lehrer») идут первыми
+const isPrio = w => w.files.some(f => /Lehrer/i.test(f));
+const prioFirst = list => [...list.filter(isPrio), ...list.filter(w => !isPrio(w))];
+function newOrder(list) { return prioFirst(baseOrder(list)); }
+function baseOrder(list) {
   const o = S.settings.newOrder;
   if (o === 'random') return shuffle(list);
   const byFile = new Map();
@@ -200,11 +204,11 @@ function pickWords(mode, size) {
     if (st === 'new') fresh.push(w);
     else if (p.due <= now) due.push(w); else rest.push(w);
   }
-  due.sort((a, b) => getP(a.key).due - getP(b.key).due);
+  due.sort((a, b) => isPrio(b) - isPrio(a) || getP(a.key).due - getP(b.key).due);
   if (mode === 'new') return newOrder(fresh).slice(0, size);
   if (mode === 'weak') {
     return pool.filter(w => { const p = getP(w.key); return p.seen > 0 && (p.box <= 1 || p.bad > p.ok); })
-      .sort((a, b) => getP(a.key).box - getP(b.key).box || getP(b.key).bad - getP(a.key).bad).slice(0, size);
+      .sort((a, b) => isPrio(b) - isPrio(a) || getP(a.key).box - getP(b.key).box || getP(b.key).bad - getP(a.key).bad).slice(0, size);
   }
   const nNew = Math.min(S.settings.newMax, fresh.length, size);
   const nDue = Math.min(due.length, size - nNew);
@@ -217,7 +221,7 @@ function pickWords(mode, size) {
   const fresh12h = now - 12 * 3600 * 1000;
   const restOld = rest.filter(w => getP(w.key).last < fresh12h)
     .sort((a, b) => getP(a.key).box - getP(b.key).box || getP(a.key).last - getP(b.key).last);
-  take(restOld);                                  // 3) слова из прошлых дней, ещё не выученные
+  take(prioFirst(restOld));                                  // 3) слова из прошлых дней, ещё не выученные
   take(newList);                                  // 4) если всё ещё мало — ещё новые слова
   take(rest.slice().sort((a, b) => getP(a.key).box - getP(b.key).box || getP(a.key).last - getP(b.key).last)); // 5) крайний случай
   return shuffle(out);
