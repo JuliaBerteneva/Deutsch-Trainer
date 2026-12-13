@@ -727,6 +727,25 @@ T_('praeteritum')['rule'] += ['Stammformen (Infinitiv — Präteritum — Partiz
 T_('perfekt')['rule'] += ['С sein: движение и изменение состояния — gehen, fahren, kommen, fliegen, laufen, schwimmen, springen, aufstehen, einschlafen, werden, bleiben, sein, sterben, passieren.',
   'Слабые: ge-…-t (gemacht, gearbeitet); без ge- на -ieren и с неотделяемой приставкой: telefoniert, besucht, bekommen, verstanden. Отделяемые: ge между приставкой и корнем (angerufen, aufgestanden).']
 
+topic('sollte', 'Советы: sollte', 'KB S.99; ÜB S.118–120 (2026-12-13)',
+ ['Совет «тебе бы стоило…» — sollte (Konjunktiv II от sollen) + инфинитив в конце.',
+  'ich sollte, du solltest, er/es/sie sollte, wir sollten, ihr solltet, sie/Sie sollten.'],
+ [mc('Du ___ mehr schlafen.', 'solltest', ['sollte', 'sollten', 'solltet'], 'du → solltest.'),
+  mc('Er ___ zum Arzt gehen.', 'sollte', ['solltest', 'sollten', 'solltet'], 'er → sollte.'),
+  mc('Ihr ___ mehr Sport machen.', 'solltet', ['sollten', 'sollte', 'solltest'], 'ihr → solltet.'),
+  mc('Sie ___ viel Tee trinken. (Sie, вежливое)', 'sollten', ['solltet', 'sollte', 'solltest'], 'Sie → sollten.'),
+  mc('Ich ___ weniger arbeiten.', 'sollte', ['sollten', 'solltest', 'solltet'], 'ich → sollte.'),
+  od('Du solltest im Bett bleiben.'),
+  od('Wir sollten jeden Tag spazieren gehen.')])
+topic('losbar', 'Прилагательные на -los и -bar', 'KB S.97; ÜB S.116 (2026-12-13)',
+ ['-los = «без чего-то»: hilflos — беспомощный, bewusstlos — без сознания.',
+  '-bar = «можно это сделать»: essbar — съедобный, erreichbar — доступный.'],
+ [mc('Man kann diese Pflanze essen. Sie ist ___.', 'essbar', ['esslos', 'essig', 'essend'], 'можно есть → -bar.'),
+  mc('Er hat keinen Erfolg. Er ist ___.', 'erfolglos', ['erfolgbar', 'erfolgreich', 'erfolgt'], 'без успеха → -los.'),
+  mc('Man kann das T-Shirt waschen. Es ist ___.', 'waschbar', ['waschlos', 'waschig', 'gewaschen'], 'можно стирать → -bar.'),
+  mc('Sie braucht Hilfe und kann nichts tun. Sie ist ___.', 'hilflos', ['hilfbar', 'hilfreich', 'behilflich'], 'без помощи → -los.'),
+  mc('Ich kann ihn nicht anrufen. Er ist nicht ___.', 'erreichbar', ['erreichlos', 'erreicht', 'reichlich'], 'можно связаться → -bar.'),
+  mc('Sie ärgert sich ohne Grund, also ___.', 'grundlos', ['grundbar', 'gründlich', 'grundsätzlich'], 'без причины → -los.')])
 # ---- порядок слов
 add('dass', [od(x) for x in ['Ich weiß, dass er heute nicht kommt.', 'Sie sagt, dass das Wetter schön ist.', 'Er glaubt, dass sie recht hat.', 'Ich hoffe, dass du bald kommst.', 'Es ist wichtig, dass wir pünktlich sind.', 'Er meint, dass der Film gut war.', 'Ich finde, dass Deutsch nicht leicht ist.', 'Wir wissen, dass ihr Hunger habt.']])
 add('relativ', [od(x) for x in ['Das ist der Mann, der neben mir wohnt.', 'Wo ist das Buch, das ich gestern gekauft habe?', 'Die Frau, die dort arbeitet, ist nett.', 'Ich kenne den Mann, den du gesehen hast.', 'Das ist die Tasche, die ich suche.', 'Der Hund, der bellt, gehört meinem Nachbarn.', 'Ich möchte ein Haus, das einen Garten hat.', 'Das sind die Schuhe, die ich gekauft habe.']])

@@ -14551,5 +14551,160 @@
 "e": "Kind → Kindheit (детство)."
 }
 ]
+},
+{
+"id": "sollte",
+"title": "Советы: sollte",
+"src": "KB S.99; ÜB S.118–120 (2026-12-13)",
+"rule": [
+"Совет «тебе бы стоило…» — sollte (Konjunktiv II от sollen) + инфинитив в конце.",
+"ich sollte, du solltest, er/es/sie sollte, wir sollten, ihr solltet, sie/Sie sollten."
+],
+"items": [
+{
+"t": "mc",
+"q": "Du ___ mehr schlafen.",
+"a": "solltest",
+"w": [
+"sollte",
+"sollten",
+"solltet"
+],
+"e": "du → solltest."
+},
+{
+"t": "mc",
+"q": "Er ___ zum Arzt gehen.",
+"a": "sollte",
+"w": [
+"solltest",
+"sollten",
+"solltet"
+],
+"e": "er → sollte."
+},
+{
+"t": "mc",
+"q": "Ihr ___ mehr Sport machen.",
+"a": "solltet",
+"w": [
+"sollten",
+"sollte",
+"solltest"
+],
+"e": "ihr → solltet."
+},
+{
+"t": "mc",
+"q": "Sie ___ viel Tee trinken. (Sie, вежливое)",
+"a": "sollten",
+"w": [
+"solltet",
+"sollte",
+"solltest"
+],
+"e": "Sie → sollten."
+},
+{
+"t": "mc",
+"q": "Ich ___ weniger arbeiten.",
+"a": "sollte",
+"w": [
+"sollten",
+"solltest",
+"solltet"
+],
+"e": "ich → sollte."
+},
+{
+"t": "order",
+"s": "Du solltest im Bett bleiben.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Wir sollten jeden Tag spazieren gehen.",
+"e": "",
+"hint": ""
+}
+]
+},
+{
+"id": "losbar",
+"title": "Прилагательные на -los и -bar",
+"src": "KB S.97; ÜB S.116 (2026-12-13)",
+"rule": [
+"-los = «без чего-то»: hilflos — беспомощный, bewusstlos — без сознания.",
+"-bar = «можно это сделать»: essbar — съедобный, erreichbar — доступный."
+],
+"items": [
+{
+"t": "mc",
+"q": "Man kann diese Pflanze essen. Sie ist ___.",
+"a": "essbar",
+"w": [
+"esslos",
+"essig",
+"essend"
+],
+"e": "можно есть → -bar."
+},
+{
+"t": "mc",
+"q": "Er hat keinen Erfolg. Er ist ___.",
+"a": "erfolglos",
+"w": [
+"erfolgbar",
+"erfolgreich",
+"erfolgt"
+],
+"e": "без успеха → -los."
+},
+{
+"t": "mc",
+"q": "Man kann das T-Shirt waschen. Es ist ___.",
+"a": "waschbar",
+"w": [
+"waschlos",
+"waschig",
+"gewaschen"
+],
+"e": "можно стирать → -bar."
+},
+{
+"t": "mc",
+"q": "Sie braucht Hilfe und kann nichts tun. Sie ist ___.",
+"a": "hilflos",
+"w": [
+"hilfbar",
+"hilfreich",
+"behilflich"
+],
+"e": "без помощи → -los."
+},
+{
+"t": "mc",
+"q": "Ich kann ihn nicht anrufen. Er ist nicht ___.",
+"a": "erreichbar",
+"w": [
+"erreichlos",
+"erreicht",
+"reichlich"
+],
+"e": "можно связаться → -bar."
+},
+{
+"t": "mc",
+"q": "Sie ärgert sich ohne Grund, also ___.",
+"a": "grundlos",
+"w": [
+"grundbar",
+"gründlich",
+"grundsätzlich"
+],
+"e": "без причины → -los."
+}
+]
 }
 ]
