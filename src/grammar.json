@@ -14706,5 +14706,188 @@
 "e": "без причины → -los."
 }
 ]
+},
+{
+"id": "etwasnichts",
+"title": "etwas / nichts + прилагательное: etwas Süßes, nichts Scharfes",
+"src": "KB S.107; ÜB S.125–126 (2026-12-17)",
+"rule": [
+"После etwas / nichts прилагательное становится существительным: пишется с большой буквы и получает окончание -es.",
+"klein → etwas Kleines, scharf → nichts Scharfes, schön → etwas Schönes, vegan → nichts Veganes."
+],
+"items": [
+{
+"t": "mc",
+"q": "Ich möchte etwas ___. (süß)",
+"a": "Süßes",
+"w": [
+"süßes",
+"Süße",
+"Süßen"
+],
+"e": "etwas + прил. с большой буквы + -es."
+},
+{
+"t": "mc",
+"q": "Er isst nichts ___. (scharf)",
+"a": "Scharfes",
+"w": [
+"scharfes",
+"Scharfe",
+"Scharf"
+],
+"e": "nichts + Прил-es."
+},
+{
+"t": "mc",
+"q": "Wenn ich fernsehe, esse ich etwas ___. (salzig)",
+"a": "Salziges",
+"w": [
+"salziges",
+"Salzigen",
+"Salzig"
+],
+"e": "etwas Salziges."
+},
+{
+"t": "mc",
+"q": "Ich suche etwas ___ für meine Frau. (schön)",
+"a": "Schönes",
+"w": [
+"Schöne",
+"schönes",
+"Schönen"
+],
+"e": "etwas Schönes."
+},
+{
+"t": "mc",
+"q": "Sie möchte nichts ___. (vegan)",
+"a": "Veganes",
+"w": [
+"veganes",
+"Vegane",
+"Veganen"
+],
+"e": "nichts Veganes."
+},
+{
+"t": "mc",
+"q": "Ich kann leider nichts ___ kaufen. (teuer)",
+"a": "Teures",
+"w": [
+"teures",
+"Teuer",
+"Teuren"
+],
+"e": "teuer теряет e: Teures."
+},
+{
+"t": "order",
+"s": "Ich esse nichts Scharfes.",
+"e": "",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Möchtest du etwas Kleines essen?",
+"e": "",
+"hint": ""
+}
+]
+},
+{
+"id": "welchdies",
+"title": "welch- / dies-: Welchen Rotwein? – Diesen hier.",
+"src": "KB S.108–109; ÜB S.128–129 (2026-12-17)",
+"rule": [
+"welch- (какой?) и dies- (этот) склоняются как определённый артикль: der → welcher/dieser, das → welches/dieses, die → welche/diese.",
+"Akkusativ меняется только мужской род: welchen/diesen Wein. das/die/Pl. как в Nominativ."
+],
+"items": [
+{
+"t": "mc",
+"q": "___ Wein empfehlen Sie mir? (Akk.)",
+"a": "Welchen",
+"w": [
+"Welcher",
+"Welches",
+"Welche"
+],
+"e": "der Wein, Akk. → welchen."
+},
+{
+"t": "mc",
+"q": "Ich nehme ___ Steak hier.",
+"a": "dieses",
+"w": [
+"diesen",
+"dieser",
+"diese"
+],
+"e": "das Steak → dieses."
+},
+{
+"t": "mc",
+"q": "___ Beilage passt zum Fleisch?",
+"a": "Welche",
+"w": [
+"Welcher",
+"Welchen",
+"Welches"
+],
+"e": "die Beilage → welche."
+},
+{
+"t": "mc",
+"q": "___ Restaurant sieht nett aus.",
+"a": "Dieses",
+"w": [
+"Dieser",
+"Diesen",
+"Diese"
+],
+"e": "das Restaurant → dieses."
+},
+{
+"t": "mc",
+"q": "___ Tisch nehmen wir? (Akk.)",
+"a": "Welchen",
+"w": [
+"Welcher",
+"Welches",
+"Welchem"
+],
+"e": "der Tisch, Akk. → welchen."
+},
+{
+"t": "mc",
+"q": "___ Tee schmeckt Ihnen am besten? (Nom.)",
+"a": "Welcher",
+"w": [
+"Welchen",
+"Welches",
+"Welche"
+],
+"e": "der Tee, Nom. → welcher."
+},
+{
+"t": "mc",
+"q": "Ich möchte ___ Bohnen hier.",
+"a": "diese",
+"w": [
+"dieser",
+"diesen",
+"dieses"
+],
+"e": "Plural → diese."
+},
+{
+"t": "order",
+"s": "Welchen Rotwein empfehlen Sie?",
+"e": "",
+"hint": ""
+}
+]
 }
 ]

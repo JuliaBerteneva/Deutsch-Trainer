@@ -746,6 +746,28 @@ topic('losbar', 'Прилагательные на -los и -bar', 'KB S.97; ÜB 
   mc('Sie braucht Hilfe und kann nichts tun. Sie ist ___.', 'hilflos', ['hilfbar', 'hilfreich', 'behilflich'], 'без помощи → -los.'),
   mc('Ich kann ihn nicht anrufen. Er ist nicht ___.', 'erreichbar', ['erreichlos', 'erreicht', 'reichlich'], 'можно связаться → -bar.'),
   mc('Sie ärgert sich ohne Grund, also ___.', 'grundlos', ['grundbar', 'gründlich', 'grundsätzlich'], 'без причины → -los.')])
+topic('etwasnichts', 'etwas / nichts + прилагательное: etwas Süßes, nichts Scharfes', 'KB S.107; ÜB S.125–126 (2026-12-17)',
+ ['После etwas / nichts прилагательное становится существительным: пишется с большой буквы и получает окончание -es.',
+  'klein → etwas Kleines, scharf → nichts Scharfes, schön → etwas Schönes, vegan → nichts Veganes.'],
+ [mc('Ich möchte etwas ___. (süß)', 'Süßes', ['süßes', 'Süße', 'Süßen'], 'etwas + прил. с большой буквы + -es.'),
+  mc('Er isst nichts ___. (scharf)', 'Scharfes', ['scharfes', 'Scharfe', 'Scharf'], 'nichts + Прил-es.'),
+  mc('Wenn ich fernsehe, esse ich etwas ___. (salzig)', 'Salziges', ['salziges', 'Salzigen', 'Salzig'], 'etwas Salziges.'),
+  mc('Ich suche etwas ___ für meine Frau. (schön)', 'Schönes', ['Schöne', 'schönes', 'Schönen'], 'etwas Schönes.'),
+  mc('Sie möchte nichts ___. (vegan)', 'Veganes', ['veganes', 'Vegane', 'Veganen'], 'nichts Veganes.'),
+  mc('Ich kann leider nichts ___ kaufen. (teuer)', 'Teures', ['teures', 'Teuer', 'Teuren'], 'teuer теряет e: Teures.'),
+  od('Ich esse nichts Scharfes.'),
+  od('Möchtest du etwas Kleines essen?')])
+topic('welchdies', 'welch- / dies-: Welchen Rotwein? – Diesen hier.', 'KB S.108–109; ÜB S.128–129 (2026-12-17)',
+ ['welch- (какой?) и dies- (этот) склоняются как определённый артикль: der → welcher/dieser, das → welches/dieses, die → welche/diese.',
+  'Akkusativ меняется только мужской род: welchen/diesen Wein. das/die/Pl. как в Nominativ.'],
+ [mc('___ Wein empfehlen Sie mir? (Akk.)', 'Welchen', ['Welcher', 'Welches', 'Welche'], 'der Wein, Akk. → welchen.'),
+  mc('Ich nehme ___ Steak hier.', 'dieses', ['diesen', 'dieser', 'diese'], 'das Steak → dieses.'),
+  mc('___ Beilage passt zum Fleisch?', 'Welche', ['Welcher', 'Welchen', 'Welches'], 'die Beilage → welche.'),
+  mc('___ Restaurant sieht nett aus.', 'Dieses', ['Dieser', 'Diesen', 'Diese'], 'das Restaurant → dieses.'),
+  mc('___ Tisch nehmen wir? (Akk.)', 'Welchen', ['Welcher', 'Welches', 'Welchem'], 'der Tisch, Akk. → welchen.'),
+  mc('___ Tee schmeckt Ihnen am besten? (Nom.)', 'Welcher', ['Welchen', 'Welches', 'Welche'], 'der Tee, Nom. → welcher.'),
+  mc('Ich möchte ___ Bohnen hier.', 'diese', ['dieser', 'diesen', 'dieses'], 'Plural → diese.'),
+  od('Welchen Rotwein empfehlen Sie?')])
 # ---- порядок слов
 add('dass', [od(x) for x in ['Ich weiß, dass er heute nicht kommt.', 'Sie sagt, dass das Wetter schön ist.', 'Er glaubt, dass sie recht hat.', 'Ich hoffe, dass du bald kommst.', 'Es ist wichtig, dass wir pünktlich sind.', 'Er meint, dass der Film gut war.', 'Ich finde, dass Deutsch nicht leicht ist.', 'Wir wissen, dass ihr Hunger habt.']])
 add('relativ', [od(x) for x in ['Das ist der Mann, der neben mir wohnt.', 'Wo ist das Buch, das ich gestern gekauft habe?', 'Die Frau, die dort arbeitet, ist nett.', 'Ich kenne den Mann, den du gesehen hast.', 'Das ist die Tasche, die ich suche.', 'Der Hund, der bellt, gehört meinem Nachbarn.', 'Ich möchte ein Haus, das einen Garten hat.', 'Das sind die Schuhe, die ich gekauft habe.']])
