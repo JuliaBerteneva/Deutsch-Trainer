@@ -768,6 +768,29 @@ topic('welchdies', 'welch- / dies-: Welchen Rotwein? – Diesen hier.', 'KB S.10
   mc('___ Tee schmeckt Ihnen am besten? (Nom.)', 'Welcher', ['Welchen', 'Welches', 'Welche'], 'der Tee, Nom. → welcher.'),
   mc('Ich möchte ___ Bohnen hier.', 'diese', ['dieser', 'diesen', 'dieses'], 'Plural → diese.'),
   od('Welchen Rotwein empfehlen Sie?')])
+topic('relativpraep', 'Relativsatz с предлогом: mit dem, zu der, von denen', 'KB S.125; ÜB S.149–150, 152 (2026-12-29)',
+ ['Предлог стоит перед относительным местоимением: Das Fest, zu dem sie viele Gäste einlädt, …',
+  'Род и число — как у слова, на которое ссылаемся; падеж — от предлога (mit, zu, von, bei, aus, seit → Dativ).',
+  'Dativ: der → dem, das → dem, die → der, Plural → denen. Глагол в конце.',
+  'in / an + Dativ, если вопрос wo?: die Kneipe, in der wir gefeiert haben.'],
+ [mc('Die Party, zu ___ ich gestern gefahren bin, war toll.', 'der', ['dem', 'die', 'denen'], 'die Party (f.), zu + Dativ → der.'),
+  mc('Die Gäste, mit ___ ich geredet habe, waren nett.', 'denen', ['den', 'die', 'dem'], 'Plural, mit + Dativ → denen.'),
+  mc('Das Geschenk, von ___ du gesprochen hast, war schön.', 'dem', ['das', 'der', 'den'], 'das Geschenk (n.), von + Dativ → dem.'),
+  mc('Der DJ, von ___ ich träume, ist zu teuer.', 'dem', ['den', 'der', 'denen'], 'der DJ (m.), von + Dativ → dem.'),
+  mc('Die Kneipe, in ___ wir gefeiert haben, war klein.', 'der', ['die', 'dem', 'denen'], 'die Kneipe (f.), wo? in + Dativ → der.'),
+  mc('Die Freunde, bei ___ ich wohne, heiraten bald.', 'denen', ['dem', 'den', 'der'], 'Plural, bei + Dativ → denen.'),
+  od('Das Land, in dem ich lebe, ist schön.', 'Предлог + местоимение, глагол в конце придаточного.'),
+  od('Das ist der Mann, mit dem ich getanzt habe.', 'mit + Dativ → dem, глагол в конце.')])
+topic('diminutiv', 'Уменьшительные: -chen и -lein', 'KB S.126; ÜB S.151 (2026-12-29)',
+ ['-chen / -lein = маленький предмет: das Herz → das Herzchen / das Herzlein.',
+  'Всегда средний род: die Karte → das Kärtchen, der Mann → das Männlein.',
+  'a, o, u, au обычно получают умлаут; конечная -e выпадает. Plural не меняется: die Kärtchen.'],
+ [mc('eine kleine Karte = ___', 'das Kärtchen', ['die Kärtchen', 'das Kartechen', 'der Kärtchen'], '-chen → das; a → ä, -e выпадает.'),
+  mc('eine kleine Stadt = ___', 'das Städtchen', ['die Städtchen', 'das Stadtchen', 'die Stadtlein'], '-chen → das; a → ä.'),
+  mc('Das Köpfchen kommt von ___.', 'der Kopf', ['das Kopf', 'die Kopf', 'die Köpfe'], 'основа — der Kopf.'),
+  mc('Das Männlein kommt von ___.', 'der Mann', ['das Mann', 'die Männer', 'der Männ'], 'основа — der Mann.'),
+  mc('Sie dekoriert den Tisch mit kleinen ___.', 'Herzchen', ['Herzchens', 'Herzchener', 'Herzches'], 'Plural на -chen не меняется.'),
+  mc('___ Spielchen macht Spaß.', 'Das', ['Der', 'Die', 'Den'], 'всё на -chen — das.')])
 # ---- порядок слов
 add('dass', [od(x) for x in ['Ich weiß, dass er heute nicht kommt.', 'Sie sagt, dass das Wetter schön ist.', 'Er glaubt, dass sie recht hat.', 'Ich hoffe, dass du bald kommst.', 'Es ist wichtig, dass wir pünktlich sind.', 'Er meint, dass der Film gut war.', 'Ich finde, dass Deutsch nicht leicht ist.', 'Wir wissen, dass ihr Hunger habt.']])
 add('relativ', [od(x) for x in ['Das ist der Mann, der neben mir wohnt.', 'Wo ist das Buch, das ich gestern gekauft habe?', 'Die Frau, die dort arbeitet, ist nett.', 'Ich kenne den Mann, den du gesehen hast.', 'Das ist die Tasche, die ich suche.', 'Der Hund, der bellt, gehört meinem Nachbarn.', 'Ich möchte ein Haus, das einen Garten hat.', 'Das sind die Schuhe, die ich gekauft habe.']])

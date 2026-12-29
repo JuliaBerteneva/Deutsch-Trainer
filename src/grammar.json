@@ -14889,5 +14889,174 @@
 "hint": ""
 }
 ]
+},
+{
+"id": "relativpraep",
+"title": "Relativsatz с предлогом: mit dem, zu der, von denen",
+"src": "KB S.125; ÜB S.149–150, 152 (2026-12-29)",
+"rule": [
+"Предлог стоит перед относительным местоимением: Das Fest, zu dem sie viele Gäste einlädt, …",
+"Род и число — как у слова, на которое ссылаемся; падеж — от предлога (mit, zu, von, bei, aus, seit → Dativ).",
+"Dativ: der → dem, das → dem, die → der, Plural → denen. Глагол в конце.",
+"in / an + Dativ, если вопрос wo?: die Kneipe, in der wir gefeiert haben."
+],
+"items": [
+{
+"t": "mc",
+"q": "Die Party, zu ___ ich gestern gefahren bin, war toll.",
+"a": "der",
+"w": [
+"dem",
+"die",
+"denen"
+],
+"e": "die Party (f.), zu + Dativ → der."
+},
+{
+"t": "mc",
+"q": "Die Gäste, mit ___ ich geredet habe, waren nett.",
+"a": "denen",
+"w": [
+"den",
+"die",
+"dem"
+],
+"e": "Plural, mit + Dativ → denen."
+},
+{
+"t": "mc",
+"q": "Das Geschenk, von ___ du gesprochen hast, war schön.",
+"a": "dem",
+"w": [
+"das",
+"der",
+"den"
+],
+"e": "das Geschenk (n.), von + Dativ → dem."
+},
+{
+"t": "mc",
+"q": "Der DJ, von ___ ich träume, ist zu teuer.",
+"a": "dem",
+"w": [
+"den",
+"der",
+"denen"
+],
+"e": "der DJ (m.), von + Dativ → dem."
+},
+{
+"t": "mc",
+"q": "Die Kneipe, in ___ wir gefeiert haben, war klein.",
+"a": "der",
+"w": [
+"die",
+"dem",
+"denen"
+],
+"e": "die Kneipe (f.), wo? in + Dativ → der."
+},
+{
+"t": "mc",
+"q": "Die Freunde, bei ___ ich wohne, heiraten bald.",
+"a": "denen",
+"w": [
+"dem",
+"den",
+"der"
+],
+"e": "Plural, bei + Dativ → denen."
+},
+{
+"t": "order",
+"s": "Das Land, in dem ich lebe, ist schön.",
+"e": "Предлог + местоимение, глагол в конце придаточного.",
+"hint": ""
+},
+{
+"t": "order",
+"s": "Das ist der Mann, mit dem ich getanzt habe.",
+"e": "mit + Dativ → dem, глагол в конце.",
+"hint": ""
+}
+]
+},
+{
+"id": "diminutiv",
+"title": "Уменьшительные: -chen и -lein",
+"src": "KB S.126; ÜB S.151 (2026-12-29)",
+"rule": [
+"-chen / -lein = маленький предмет: das Herz → das Herzchen / das Herzlein.",
+"Всегда средний род: die Karte → das Kärtchen, der Mann → das Männlein.",
+"a, o, u, au обычно получают умлаут; конечная -e выпадает. Plural не меняется: die Kärtchen."
+],
+"items": [
+{
+"t": "mc",
+"q": "eine kleine Karte = ___",
+"a": "das Kärtchen",
+"w": [
+"die Kärtchen",
+"das Kartechen",
+"der Kärtchen"
+],
+"e": "-chen → das; a → ä, -e выпадает."
+},
+{
+"t": "mc",
+"q": "eine kleine Stadt = ___",
+"a": "das Städtchen",
+"w": [
+"die Städtchen",
+"das Stadtchen",
+"die Stadtlein"
+],
+"e": "-chen → das; a → ä."
+},
+{
+"t": "mc",
+"q": "Das Köpfchen kommt von ___.",
+"a": "der Kopf",
+"w": [
+"das Kopf",
+"die Kopf",
+"die Köpfe"
+],
+"e": "основа — der Kopf."
+},
+{
+"t": "mc",
+"q": "Das Männlein kommt von ___.",
+"a": "der Mann",
+"w": [
+"das Mann",
+"die Männer",
+"der Männ"
+],
+"e": "основа — der Mann."
+},
+{
+"t": "mc",
+"q": "Sie dekoriert den Tisch mit kleinen ___.",
+"a": "Herzchen",
+"w": [
+"Herzchens",
+"Herzchener",
+"Herzches"
+],
+"e": "Plural на -chen не меняется."
+},
+{
+"t": "mc",
+"q": "___ Spielchen macht Spaß.",
+"a": "Das",
+"w": [
+"Der",
+"Die",
+"Den"
+],
+"e": "всё на -chen — das."
+}
+]
 }
 ]
